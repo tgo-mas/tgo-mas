@@ -1,9 +1,9 @@
 ## Oi, sou Thomas, seja bem-vindo(a) ao meu GitHub!
 
 <ul>
-          <li>Estudante de Ciências e Tecnologia</li>
-          <li>Técnico em Informática</li>
-          <li>Aspirante à programador e analista de sistemas :)</li>
+          <li>Técnico de Tecnologia da Informação na BCZM-UFRN</li>
+          <li>Estudante de Ciências e Tecnologia na UFRN</li>
+          <li>Técnico em Informática pelo IFRN</li>
 </ul>
 
 ### Tecnologias & Linguagens
